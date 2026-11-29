@@ -1,0 +1,45 @@
+.swiper-pagination-bullet-active {
+    background-color: var(--color-primary);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Custom Radio Button Styling */
+input[type="radio"]:checked + label span {
+    border-color: var(--color-primary);
+    background-color: var(--color-primary);
+    box-shadow: inset 0 0 0 3px white;
+}
+
+input[type="radio"] + label span {
+    transition: background .2s, transform .2s;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    color: #1f2937;
+}
+
+.swiper-button-prev:after,
+.swiper-button-next:after {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.tab-btn.active {
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-primary);
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
