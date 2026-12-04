@@ -1,3 +1,3 @@
 # Merge Conflict Practice
 
-Feature description: Initial version
+Feature description: Checkout validation
