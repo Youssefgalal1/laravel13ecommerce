@@ -1,24 +1,45 @@
+
+# Logs
 *.log
+
+# Operating System
 .DS_Store
+Thumbs.db
+
+# Environment files and secrets
 .env
 .env.backup
 .env.production
-.phpactor.json
-.phpunit.result.cache
-/.fleet
-/.idea
-/.nova
-/.phpunit.cache
-/.vscode
-/.zed
 /auth.json
-/node_modules
-/public/build
-/public/hot
+
+# Dependencies
+/vendor/
+node_modules/
+
+# IDE and Editors
+/.fleet/
+/.idea/
+/.nova/
+/.vscode/
+/.zed/
+/.phpactor.json
+
+# PHPUnit
+.phpunit.result.cache
+/.phpunit.cache
+
+# Laravel
+/bootstrap/compiled.php
+/app/storage/
 /public/storage
+/public/hot
+/public_html/storage
+/public_html/hot
 /storage/*.key
+/public/build
 /storage/pail
-/vendor
-Homestead.json
+
+# Homestead
 Homestead.yaml
-Thumbs.db
+Homestead.json
+/.vagrant/
