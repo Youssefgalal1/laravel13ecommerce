@@ -12,3 +12,9 @@ for the Laravel E-commerce application.
 5. Create the order.
 6. Process payment.
 7. Update the order status.
+
+## Payment Failure Handling
+
+If payment fails, the order must not be marked as paid
+or completed. The application should handle the failed
+payment attempt and maintain an appropriate order status.
