@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\CartController;
+use App\Http\Controllers\CouponController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\ProfileController;
@@ -10,6 +11,7 @@ use App\Http\Controllers\UserController;
 use App\Http\Controllers\WishlistController;
 use App\Http\Middleware\AuthAdmin;
 use Illuminate\Support\Facades\Route;
+
 
 
 
@@ -71,6 +73,12 @@ Route::middleware([AuthAdmin::class])->group(function(){
     Route::delete('/admin/products-bulk-delete',[ProductController::class,'productBulkDelete'])->name('admin.products.bulk.delete');
     Route::get('/admin/product-export',[ProductController::class,'productExport'])->name('admin.product.export');
 
+    Route::get('/admin/coupons',[CouponController::class,'coupons'])->name('admin.coupons');
+    Route::get('/admin/coupon-add',[CouponController::class,'coupon_add'])->name('admin.coupon.add');
+    Route::post('/admin/coupon-store',[CouponController::class,'coupon_store'])->name('admin.coupon.store');
+    Route::get('/admin/coupon-edit/{coupon}',[CouponController::class,'coupon_edit'])->name('admin.coupon.edit');
+    Route::put('/admin/coupon-update/{coupon}',[CouponController::class,'coupon_update'])->name('admin.coupon.update');
+    Route::delete('/admin/coupon-delete/{coupon}',[CouponController::class,'coupon_delete'])->name('admin.coupon.delete');
 });
 
 require __DIR__.'/auth.php';
